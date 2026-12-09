@@ -1,0 +1,362 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color:#211b1b;;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+.imaging {
+    margin-top: -30px;
+    margin-left: -50px;
+    margin-right: -50px;
+    height: 230px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.imaging img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    padding: 9px 15px;
+    border: 1px solid rgb(255,255,255,0.6);
+    border-radius: 20px;
+}
+nav a:hover {
+    background: white;
+    color: #dc352b;
+}
+.banner1 {
+    min-height: 620px;
+    padding: 130px 8% 80px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #dc352b;
+}
+.bannerint {
+    width: 60%;
+    position: relative;
+    z-index: 2;
+}
+.bannerint h1 {
+    margin: 0;
+    font-size: 110px;
+    line-height: 0.95;
+    color: white;
+    letter-spacing: -5px;
+}
+.bannerint h2 {
+    margin: 25px 0 10px;
+    font-size: 32px;
+    font-weight: normal;
+    color: #ffe7dc;
+}
+.bannerint p {
+    max-width: 480px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #ffe5dc;
+    margin: 20px 0 30px;
+}
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    background: white;
+    color: #211b1b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.button:hover {
+    background: #211b1b;
+    color: white;
+}
+.card-art {
+    position: absolute;
+    right: 9%;
+    bottom: 0;
+    width: 35%;
+    height: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.art-circle {
+    position: absolute;
+    width: 310px;
+    height: 310px;
+    border-radius: 50%;
+    background: #f5d0bd;
+    opacity: 0.95;
+}
+.art-card {
+    position: relative;
+    z-index: 2;
+    width: 220px;
+    height: 330px;
+    background: #211b1b;
+    border: 7px solid white;
+    border-radius: 110px 110px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 25px;
+    box-shadow: 15px 15px 0 rgb(0,0,0,0.15);
+}
+.art-card span {
+    color: white;
+    font-size: 65px;
+    font-weight: bold;
+}
+.art-card small {
+    color: #ff5a4c;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+.japanese {
+    position: absolute;
+    right: -25px;
+    top: 25%;
+    writing-mode: vertical-rl;
+    font-size: 200%;
+    color: white;
+    font-weight: bold;
+}
+.japanese_normal {
+    right: -25px;
+    top: 25%;
+    font-size: 200%;
+    color: white;
+    font-weight: bold;
+}
+.info1, .projects, .skills, .contact {
+    background: #211b1b;
+    padding: 100px 8%;
+    position: relative;
+}
+.info1 {
+    margin-top: -22px;
+    border-radius: 20px 20px 0 0;
+}
+.section-title {
+    margin: 0 0 45px;
+    color: white;
+    font-size: 55px;
+    text-align: left;
+    line-height: 1.15;
+    max-width: 650px;
+    text-transform: uppercase;
+}
+.about {
+    max-width: 750px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #c9c1bd;
+}
+.about p {
+    margin: 0;
+}
+.about-label {
+    display: inline-block;
+    margin-top: 30px;
+    background: #dc352b;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.about-label:hover {
+    background: white;
+    color: #dc352b;
+}
+.projects {
+    padding-top: 80px;
+}
+.project-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.project {
+    min-height: 230px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 18px;
+    background: #f8f6f2;
+    color: #211b1b;    
+    position: relative;
+    overflow: hidden;
+}
+.project h3 {
+    margin: 25px 0 10px;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+.project p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #69615d;
+}
+.skills {
+    text-align: center;
+    margin-top:-65px;
+}
+.pskill {
+    display: inline-flex;
+    width: 175px;
+    height: 175px;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 30%;
+    margin: 40px 40px 25px;
+    padding: 40px;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    vertical-align: top;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight:bold;
+}
+.pskill img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+    object-fit: contain;
+    display: block;
+}
+.contact {
+    margin-top:-18px;
+    text-align: center;
+    background: #dc352b;
+    border-radius: 20px 20px 0 0;
+}
+.contact .section-title {
+    text-align: center;
+    margin: auto auto 25px;
+}
+.contact p {
+    color: #ffe5dc;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+.contact .button {
+    background: #211b1b;
+    color: white;
+}
+.contact .button:hover {
+    background: white;
+    color: #dc352b;
+}
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #211b1b;
+    color: #bcb2ad;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+.divider {
+    width: 65px;
+    height: 5px;
+    background: #dc352b;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+@media (max-width: 750px) {
+    body {
+        padding: 8px;
+    }
+    nav {
+        left: 8px;
+        right: 8px;
+        padding: 20px 15px;
+    }
+    .logo {
+        font-size: 20px;
+    }
+    nav a {
+        margin-left: 4px;
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+    .banner1 {
+        min-height: 650px;
+        padding: 130px 25px 50px;
+        align-items: flex-start;
+    }
+    .bannerint {
+        width: 100%;
+    }
+    .bannerint h1 {
+        font-size: 65px;
+    }
+    .bannerint p {
+        font-size: 14px;
+    }
+    .art-circle {
+        width: 200px;
+        height: 200px;
+    }
+    .art-card {
+        width: 140px;
+        height: 210px;
+        border-radius: 75px 75px 15px 15px;
+    }
+    .art-card span {
+        font-size: 45px;
+    }
+    .japanese {
+        right: 20px;
+        font-size: 23px;
+    }
+    .info1, .projects, .contact {
+        padding: 70px 25px;
+    }
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+    .section-title {
+        font-size: 36px;
+    }
+}
