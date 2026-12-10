@@ -253,13 +253,6 @@ footer {
     font-size: 13px;
     letter-spacing: 1px;
 }
-.divider {
-    width: 65px;
-    height: 5px;
-    background: #dc352b;
-    border-radius: 10px;
-    margin-bottom: 30px;
-}
 @media (max-width: 750px) {
     body {
         padding: 8px;
