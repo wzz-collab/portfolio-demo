@@ -291,18 +291,6 @@ footer {
     .bannerint p {
         font-size: 14px;
     }
-    .art-circle {
-        width: 200px;
-        height: 200px;
-    }
-    .art-card {
-        width: 140px;
-        height: 210px;
-        border-radius: 75px 75px 15px 15px;
-    }
-    .art-card span {
-        font-size: 45px;
-    }
     .japanese {
         right: 20px;
         font-size: 23px;
