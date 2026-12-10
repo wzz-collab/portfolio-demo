@@ -104,49 +104,6 @@ nav a:hover {
     background: #211b1b;
     color: white;
 }
-.card-art {
-    position: absolute;
-    right: 9%;
-    bottom: 0;
-    width: 35%;
-    height: 85%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-.art-circle {
-    position: absolute;
-    width: 310px;
-    height: 310px;
-    border-radius: 50%;
-    background: #f5d0bd;
-    opacity: 0.95;
-}
-.art-card {
-    position: relative;
-    z-index: 2;
-    width: 220px;
-    height: 330px;
-    background: #211b1b;
-    border: 7px solid white;
-    border-radius: 110px 110px 20px 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    align-items: center;
-    padding: 25px;
-    box-shadow: 15px 15px 0 rgb(0,0,0,0.15);
-}
-.art-card span {
-    color: white;
-    font-size: 65px;
-    font-weight: bold;
-}
-.art-card small {
-    color: #ff5a4c;
-    font-size: 13px;
-    letter-spacing: 3px;
-}
 .japanese {
     position: absolute;
     right: -25px;
